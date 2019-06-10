@@ -1,0 +1,1 @@
+## This page has moved. Please see https://robotprogrammer22.github.io/test-wiki-copy/The_Power_of_Spatial_Filters.html

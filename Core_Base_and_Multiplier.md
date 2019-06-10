@@ -1,0 +1,1 @@
+## This page has moved. Please see https://robotprogrammer22.github.io/test-wiki-copy/Core_Base_and_Multiplier.html
